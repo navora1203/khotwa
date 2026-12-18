@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan your month · Khotwa</title>
+  <meta name="theme-color" content="#F3F5FA">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/onboarding.css">
+</head>
+<body class="ob">
+  <main class="ob-card" aria-live="polite">
+    <header class="ob-head">
+      <a href="index.html" class="brand"><img src="assets/logo-mark.svg" alt=""><span>Khotwa</span></a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ar">ع</button>
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+    <div class="progress" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="step-label" id="stepLabel"></p>
+
+    <div id="view"></div>
+  </main>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/goals.js"></script>
+  <script src="js/onboarding.js"></script>
+</body>
+</html>

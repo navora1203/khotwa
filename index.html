@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khotwa · Small steps. Big months.</title>
+  <meta name="description" content="A monthly goal tracker: set your goals, log a step each day, and see if you are on track.">
+  <meta name="theme-color" content="#F3F5FA">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a href="#top" class="brand" aria-label="Khotwa">
+      <img src="assets/logo-mark.svg" alt=""><span>Khotwa</span>
+    </a>
+    <nav class="main-nav" aria-label="Page">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ar">ع</button>
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="login-link" href="app.html" data-i18n="nav.login">Log in</a>
+      <a class="btn btn-dark btn-sm hide-sm" href="start.html" data-i18n="cta.start">Plan my month</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">One month. One page. Every day counts.</p>
+        <h1>
+          <span data-i18n="hero.title1">Small steps.</span>
+          <span class="hl" data-i18n="hero.title2">Big months.</span>
+        </h1>
+        <p class="lead" data-i18n="hero.sub">Write down what you want from this month, log a step each day, and see at a glance if you are ahead, on track or slipping.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="start.html"><span data-i18n="cta.start">Plan my month</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#how" data-i18n="hero.cta2">See how it works</a>
+        </div>
+        <ul class="badges">
+          <li data-i18n="hero.b1">14 days free</li>
+          <li data-i18n="hero.b2">No card needed</li>
+          <li data-i18n="hero.b3">Phone and laptop</li>
+        </ul>
+      </div>
+
+      <!-- Product mockup (demo data) -->
+      <div class="mock" aria-hidden="true">
+        <div class="mock-card">
+          <div class="mock-top">
+            <strong class="mock-month"><span data-i18n="mock.month">December</span> 2026</strong>
+            <span class="streak">🔥 <span data-i18n="mock.streak">18-day streak</span></span>
+          </div>
+          <div class="mock-rings">
+            <div class="ring ring-exec" style="--p:61">
+              <div class="ring-box"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="42" stroke-width="10" fill="none"/><circle class="fill" cx="50" cy="50" r="42" stroke-width="10" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="39" stroke-linecap="round"/></svg><span class="val">61%</span></div>
+              <small data-i18n="mock.exec">Actions</small>
+            </div>
+            <div class="ring ring-money" style="--p:44">
+              <div class="ring-box"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="42" stroke-width="10" fill="none"/><circle class="fill" cx="50" cy="50" r="42" stroke-width="10" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="56" stroke-linecap="round"/></svg><span class="val">44%</span></div>
+              <small data-i18n="mock.money">Income</small>
+            </div>
+            <div class="ring ring-res" style="--p:70">
+              <div class="ring-box"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="42" stroke-width="10" fill="none"/><circle class="fill" cx="50" cy="50" r="42" stroke-width="10" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="30" stroke-linecap="round"/></svg><span class="val">70%</span></div>
+              <small data-i18n="mock.res">Results</small>
+            </div>
+          </div>
+          <div class="mock-status">
+            <span data-i18n="mock.day">Day 18 of 31</span>
+            <span class="pill pill-good">✓ <span data-i18n="mock.track">On track</span></span>
+          </div>
+          <ul class="mock-goals">
+            <li><span data-i18n="mock.g1">Workouts</span><b>9 / 14</b><i style="--w:64%"></i></li>
+            <li><span data-i18n="mock.g2">Client calls</span><b>19 / 30</b><i style="--w:63%"></i></li>
+            <li><span data-i18n="mock.g3">Pages read</span><b>230 / 400</b><i style="--w:58%"></i></li>
+          </ul>
+        </div>
+        <div class="mock-float">
+          <span class="flame">🔥</span><b>18</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
+      <h2 data-i18n="how.title">Three steps, then a minute a day.</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-n">1</span>
+          <h3 data-i18n="how.s1t">Pick what matters</h3>
+          <p data-i18n="how.s1d"></p>
+        </li>
+        <li class="step">
+          <span class="step-n">2</span>
+          <h3 data-i18n="how.s2t">Log a step</h3>
+          <p data-i18n="how.s2d"></p>
+        </li>
+        <li class="step">
+          <span class="step-n">3</span>
+          <h3 data-i18n="how.s3t">Read your month</h3>
+          <p data-i18n="how.s3d"></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PACE LINE -->
+  <section class="section pace">
+    <div class="wrap pace-grid">
+      <div>
+        <p class="eyebrow light" data-i18n="pace.eyebrow">The pace line</p>
+        <h2 data-i18n="pace.title">Find out on day 10, not day 30.</h2>
+        <p class="lead" data-i18n="pace.text"></p>
+        <ul class="checks">
+          <li data-i18n="pace.l1"></li>
+          <li data-i18n="pace.l2"></li>
+          <li data-i18n="pace.l3"></li>
+        </ul>
+      </div>
+      <figure class="chart-card" aria-hidden="true">
+        <div class="chart-head">
+          <span data-i18n="pace.day">Day 10 of 30</span>
+          <span class="pill pill-warn" data-i18n="pace.behind">Behind</span>
+        </div>
+        <svg viewBox="0 0 320 170" class="chart">
+          <g stroke="#2B3B55" stroke-width="1"><line x1="0" y1="20" x2="320" y2="20"/><line x1="0" y1="85" x2="320" y2="85"/><line x1="0" y1="150" x2="320" y2="150"/></g>
+          <line x1="0" y1="150" x2="320" y2="20" stroke="#8592A8" stroke-width="2" stroke-dasharray="6 6"/>
+          <polyline points="0,150 21,146 43,141 64,138 85,131 107,128 128,124 149,121 171,118 192,115 213,113" fill="none" stroke="#FF6B3D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="213" cy="113" r="6" fill="#FF6B3D" stroke="#13233A" stroke-width="3"/>
+          <circle cx="213" cy="63" r="5" fill="#8592A8"/>
+        </svg>
+        <figcaption class="legend">
+          <span><i class="dot" style="background:#FF6B3D"></i><span data-i18n="pace.you">You</span></span>
+          <span><i class="dot dash"></i><span data-i18n="pace.should">Should be</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="feat.eyebrow">Features</p>
+      <h2 data-i18n="feat.title">Everything the month needs. Nothing more.</h2>
+      <div class="features">
+        <article class="feature"><span class="ico">🎯</span><h3 data-i18n="f1t"></h3><p data-i18n="f1d"></p></article>
+        <article class="feature"><span class="ico">💰</span><h3 data-i18n="f2t"></h3><p data-i18n="f2d"></p></article>
+        <article class="feature"><span class="ico">🔥</span><h3 data-i18n="f3t"></h3><p data-i18n="f3d"></p></article>
+        <article class="feature"><span class="ico">🎁</span><h3 data-i18n="f4t"></h3><p data-i18n="f4d"></p></article>
+        <article class="feature"><span class="ico">🏆</span><h3 data-i18n="f5t"></h3><p data-i18n="f5d"></p></article>
+        <article class="feature"><span class="ico">🌍</span><h3 data-i18n="f6t"></h3><p data-i18n="f6d"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+      <h2 data-i18n="faq.title">Questions, answered</h2>
+      <div class="faq">
+        <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+        <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+        <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+        <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+        <details><summary data-i18n="q5"></summary><p data-i18n="a5"></p></details>
+        <details><summary data-i18n="q6"></summary><p data-i18n="a6"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section">
+    <div class="wrap">
+      <div class="final">
+        <h2 data-i18n="final.title">Your month starts with one step.</h2>
+        <p data-i18n="final.sub"></p>
+        <a class="btn btn-primary" href="start.html"><span data-i18n="cta.start">Plan my month</span><span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span class="brand small"><img src="assets/logo-mark.svg" alt=""><span>Khotwa</span></span>
+    <nav aria-label="Legal">
+      <a href="#" data-i18n="foot.privacy">Privacy</a>
+      <a href="#" data-i18n="foot.terms">Terms</a>
+      <a href="#" data-i18n="foot.contact">Contact</a>
+    </nav>
+    <small>© <span id="year"></span> Khotwa. <span data-i18n="foot.rights"></span></small>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script>
+  KH.apply(); KH.bindSwitch();
+  document.getElementById("year").textContent = new Date().getFullYear();
+  // Header shadow on scroll
+  const hdr = document.querySelector(".site-header");
+  addEventListener("scroll", () => hdr.classList.toggle("scrolled", scrollY > 8), { passive: true });
+  // Only one FAQ open at a time
+  document.querySelectorAll(".faq details").forEach(d => d.addEventListener("toggle", () => {
+    if (d.open) document.querySelectorAll(".faq details").forEach(o => { if (o !== d) o.open = false; });
+  }));
+</script>
+</body>
+</html>
