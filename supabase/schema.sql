@@ -98,3 +98,16 @@ create policy "own goals" on public.goals
 drop policy if exists "own snapshots" on public.snapshots;
 create policy "own snapshots" on public.snapshots
   for all using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- ---------------------------------------------------------------------------
+-- Version 2 (daily, weekly and monthly goals): everything a person has is one JSON document.
+-- The tables above are no longer used by the app.
+create table if not exists public.kh_docs (
+  user_id uuid primary key default auth.uid() references auth.users (id) on delete cascade,
+  doc jsonb not null,
+  updated_at timestamptz not null default now()
+);
+alter table public.kh_docs enable row level security;
+drop policy if exists "own doc" on public.kh_docs;
+create policy "own doc" on public.kh_docs
+  for all using (user_id = auth.uid()) with check (user_id = auth.uid());

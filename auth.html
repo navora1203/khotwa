@@ -1,37 +1,32 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Account · Khotwa</title>
+  <title>الحساب · خطوة</title>
   <meta name="theme-color" content="#F3F5FA">
   <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="robots" content="noindex">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/onboarding.css">
+  <link rel="stylesheet" href="css/plan.css">
   <link rel="stylesheet" href="css/auth.css">
 </head>
 <body class="ob">
-  <main class="ob-card auth">
+  <main class="ob-card plan auth">
     <header class="ob-head">
-      <a href="index.html" class="brand"><img src="assets/logo-mark.svg" alt=""><span>Khotwa</span></a>
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="ar">ع</button>
-        <button type="button" data-lang="fr">FR</button>
-        <button type="button" data-lang="en">EN</button>
-      </div>
+      <a href="app.html" class="brand"><img src="assets/logo-mark.svg" alt=""><span>خطوة</span></a>
     </header>
-    <p class="sub tag" data-i18n="auth.tag"></p>
     <div id="view"></div>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js" integrity="sha384-xPlYsSCG/gQjLwknZeAPdZpraBh7KIZ+GVbdBo3yzz8sCINvO7Kj215CUGYANena" crossorigin="anonymous"></script>
   <script src="js/config.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/i18n-app.js"></script>
-  <script src="js/goals.js"></script>
+  <script src="js/calc.js"></script>
   <script src="js/store.js"></script>
   <script src="js/auth.js"></script>
 </body>

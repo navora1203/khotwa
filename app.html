@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My month · Khotwa</title>
+  <title>خطوة</title>
   <meta name="theme-color" content="#F3F5FA">
   <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="robots" content="noindex">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,42 +17,41 @@
 </head>
 <body class="app">
   <header class="app-head">
-    <a href="index.html" class="brand" aria-label="Khotwa"><img src="assets/logo-mark.svg" alt=""><span>Khotwa</span></a>
+    <a href="app.html" class="brand" aria-label="خطوة"><img src="assets/logo-mark.svg" alt=""><span>خطوة</span></a>
     <div class="head-right">
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="ar">ع</button>
-        <button type="button" data-lang="fr">FR</button>
-        <button type="button" data-lang="en">EN</button>
-      </div>
+      <a href="start.html" class="btn btn-ghost btn-sm" id="edit" hidden>بدّل الأهداف</a>
       <button type="button" class="avatar" id="account" hidden></button>
     </div>
   </header>
 
-  <main id="app" class="app-main" aria-live="polite">
-    <p class="loading">…</p>
-  </main>
+  <main id="app" class="app-main"><p class="loading">…</p></main>
 
-  <dialog id="logDialog" class="log-dialog">
-    <form method="dialog" id="logForm">
-      <h2 id="logTitle"></h2>
-      <label for="logValue" data-i18n="app.current">Current value</label>
-      <div class="log-value"><input id="logValue" type="number" inputmode="decimal" min="0" step="any" required><span id="logUnit"></span></div>
-      <label for="logNote" data-i18n="app.note">Note</label>
-      <textarea id="logNote" rows="3" maxlength="300" data-i18n-ph="app.notePh"></textarea>
+  <dialog id="amountDialog" class="log-dialog">
+    <form method="dialog" id="amountForm">
+      <h2 id="amountTitle"></h2>
+      <label for="amountValue" id="amountLabel">شحال زدتي؟</label>
+      <div class="log-value"><input id="amountValue" type="number" inputmode="decimal" min="0" step="any" required><span id="amountUnit"></span></div>
       <div class="log-actions">
-        <button type="button" class="btn btn-ghost" id="logCancel" data-i18n="app.cancel">Cancel</button>
-        <button type="submit" class="btn btn-primary" data-i18n="app.save">Save</button>
+        <button type="button" class="btn btn-ghost" id="amountCancel">إلغاء</button>
+        <button type="submit" class="btn btn-primary" id="amountOk">زيد</button>
       </div>
     </form>
   </dialog>
 
+  <dialog id="accountDialog" class="log-dialog">
+    <h2>الحساب</h2>
+    <p class="acc-mail" id="accMail" dir="ltr"></p>
+    <div class="acc-btns">
+      <button type="button" class="btn btn-ghost" id="accBackup">نزّل نسخة من البيانات ديالك</button>
+      <button type="button" class="btn btn-ghost" id="accOut">خرج من الحساب</button>
+      <button type="button" class="btn btn-primary" id="accClose">سد</button>
+    </div>
+  </dialog>
+
   <div class="toast" id="toast" role="status" hidden></div>
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js" integrity="sha384-xPlYsSCG/gQjLwknZeAPdZpraBh7KIZ+GVbdBo3yzz8sCINvO7Kj215CUGYANena" crossorigin="anonymous"></script>
   <script src="js/config.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/i18n-app.js"></script>
-  <script src="js/goals.js"></script>
   <script src="js/calc.js"></script>
   <script src="js/store.js"></script>
   <script src="js/app.js"></script>
